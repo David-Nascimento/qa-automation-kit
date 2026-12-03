@@ -1,0 +1,8 @@
+title = "qa-automation-kit"
+
+[extend]
+useDefault = true
+
+[allowlist]
+description = "Segredos FALSOS usados para testar o quality gate"
+paths = ['''exemplos/projeto-ruim/.*''']

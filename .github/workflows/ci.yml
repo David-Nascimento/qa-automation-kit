@@ -1,0 +1,55 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Frontmatter das skills
+        run: |
+          erro=0
+          for f in .agents/skills/*/SKILL.md; do
+            d=$(basename "$(dirname "$f")")
+            if ! head -1 "$f" | grep -q '^---$' || ! grep -q "^name: $d$" "$f" || ! grep -q '^description: .\+' "$f"; then
+              echo "::error file=$f::frontmatter inválido (name deve ser igual à pasta e description obrigatória)"; erro=1
+            fi
+          done
+          exit $erro
+
+      - name: Comandos referenciam skills existentes
+        run: |
+          erro=0
+          for t in .gemini/commands/*.toml; do
+            for s in $(grep -o '\.agents/skills/[a-z0-9-]*' "$t" | sort -u); do
+              [ -d "$s" ] || { echo "::error file=$t::skill inexistente: $s"; erro=1; }
+            done
+          done
+          exit $erro
+
+      - name: shellcheck (informativo)
+        continue-on-error: true
+        run: shellcheck -S error .agents/skills/static-quality-gate/scripts/quality_gate.sh
+
+      - name: Gate aprova o projeto bom
+        working-directory: exemplos/projeto-bom
+        run: QG_CONF="$PWD/quality-gate.conf" bash ../../.agents/skills/static-quality-gate/scripts/quality_gate.sh
+
+      - name: Gate reprova o projeto ruim
+        working-directory: exemplos/projeto-ruim
+        run: |
+          if QG_CONF="$PWD/quality-gate.conf" bash ../../.agents/skills/static-quality-gate/scripts/quality_gate.sh; then
+            echo "::error::o gate deveria reprovar o projeto ruim"; exit 1
+          fi
+
+      - name: gitleaks
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITLEAKS_ENABLE_COMMENTS: "false"
+          GITLEAKS_CONFIG: .gitleaks.toml

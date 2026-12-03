@@ -1,5 +1,20 @@
 # Kit de IA para Automação de Testes (Ruby/Appium, Karate, Web, API, Performance e BDD)
 
+[![CI](https://github.com/David-Nascimento/qa-automation-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/David-Nascimento/qa-automation-kit/actions/workflows/ci.yml)
+[![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green.svg)](LICENSE)
+[![Versão](https://img.shields.io/badge/vers%C3%A3o-1.0.0-blue.svg)](CHANGELOG.md)
+
+> **Em 3 linhas:** 27 skills e 10 comandos para o Gemini CLI/Antigravity criarem e revisarem testes (mobile, API, web, performance) **no padrão do seu projeto**, com um *quality gate* em shell que reprova `sleep`, `@wip`, URL fixa e segredo vazado. Sem dependência de fornecedor: é só Markdown + 1 script shell + 1 Ruby.
+
+**Começo rápido** (na raiz do seu repositório de testes):
+```bash
+git clone --depth 1 https://github.com/David-Nascimento/qa-automation-kit /tmp/kit \
+  && cp -r /tmp/kit/AGENTS.md /tmp/kit/GEMINI.md /tmp/kit/.agents /tmp/kit/.gemini . \
+  && gemini   # depois: /mapear-projeto
+```
+Quer ver o gate funcionando antes? Veja [`exemplos/`](exemplos/README.md) (um projeto aprovado e um reprovado).
+
+
 Skills e comandos em Markdown para **Gemini CLI** e **Antigravity** ajudarem a projetar, escrever, revisar e documentar testes, mantendo o projeto no padrão da empresa, com Gherkin bem escrito e sem falhas estáticas. Cobre mobile (Ruby + Appium), API (Karate, REST Assured, Postman, pytest), web E2E (Playwright, Cypress, Selenium), performance (k6, JMeter) e BDD em outras linguagens (Cucumber-JVM, Cucumber.js, Behave, pytest-bdd): o repositório usa **só as stacks que tem**, declaradas no perfil. Tudo é Markdown, um script shell e um script Ruby: independe de fornecedor de IA.
 
 > **Com pressa?** Leia o [GUIA-RAPIDO.md](GUIA-RAPIDO.md): recomendações e rotina diária numa página. Exemplos de saída de cada comando: [docs/EXEMPLOS.md](docs/EXEMPLOS.md).
@@ -44,6 +59,8 @@ Skills e comandos em Markdown para **Gemini CLI** e **Antigravity** ajudarem a p
 | Este README | Documentação de referência: instalação, estrutura, configuração, comandos, skills, quality gate |
 | [docs/EXEMPLOS.md](docs/EXEMPLOS.md) | Passo a passo com o resultado esperado de cada comando |
 | [docs/ESTRUTURA.md](docs/ESTRUTURA.md) | Estado atual do kit com árvores em imagem: estrutura, skills por tipo, mapa por frente e fluxo |
+| [exemplos/](exemplos/README.md) | Projeto bom (aprovado) e ruim (reprovado) para testar o quality gate |
+| [CONTRIBUTING.md](CONTRIBUTING.md) · [CHANGELOG.md](CHANGELOG.md) · [SECURITY.md](SECURITY.md) · [LICENSE](LICENSE) | Como contribuir, histórico de versões, segurança e licença (MIT) |
 
 ## 2. Pré-requisitos
 
@@ -84,6 +101,9 @@ GUIA-RAPIDO.md                 # recomendações e rotina diária em uma página
 docs/EXEMPLOS.md               # passo a passo com o resultado esperado de cada comando
 docs/ESTRUTURA.md              # estado atual do kit: inventário, árvores em imagem e fluxo
 docs/img/                      # imagens das árvores (+ fonte/ com os scripts que as geram)
+exemplos/                      # projeto-bom e projeto-ruim para testar o quality gate
+.github/                       # CI do kit, templates de issue e de PR
+LICENSE · VERSION · CHANGELOG.md · CONTRIBUTING.md · SECURITY.md · .gitleaks.toml
 .agents/
 ├── project-profile.md         # perfil do scaffold da empresa (fonte da verdade)
 ├── quality-gate.conf          # caminhos e regras do quality gate
@@ -257,7 +277,9 @@ Gera `.agents/quality-gate.baseline` (commite-o). A chave é regra + arquivo + c
 
 ## 10. Pré-commit e CI
 
-Independem da IA:
+O próprio kit tem CI (`.github/workflows/ci.yml`): valida o frontmatter das skills, as referências dos comandos, roda o gate nos `exemplos/` (bom = aprova, ruim = reprova) e o gitleaks.
+
+No seu projeto, independem da IA:
 ```bash
 # .git/hooks/pre-commit  (ou Lefthook/Overcommit)
 #!/usr/bin/env bash
