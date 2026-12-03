@@ -1,0 +1,14 @@
+description = "Cria teste web E2E (spec e Page Objects) na ferramenta do projeto (Playwright, Cypress ou Selenium)"
+prompt = """
+Execute o comando "novo-teste-web" deste projeto, seguindo as instruções da skill abaixo ao pé da letra.
+Antes, siga o AGENTS.md. O perfil do projeto (fonte da verdade) está injetado abaixo. Quando a skill citar outra skill pelo nome, ative essa skill.
+
+Argumentos informados pelo usuário (podem estar vazios):
+{{args}}
+
+--- Perfil do projeto (.agents/project-profile.md) ---
+@{.agents/project-profile.md}
+
+--- Skill "novo-teste-web" (.agents/skills/novo-teste-web/SKILL.md) ---
+@{.agents/skills/novo-teste-web/SKILL.md}
+"""

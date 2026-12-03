@@ -1,0 +1,14 @@
+description = "Corrige os bloqueadores do quality gate e roda de novo até passar"
+prompt = """
+Execute o comando "corrigir" deste projeto, seguindo as instruções da skill abaixo ao pé da letra.
+Antes, siga o AGENTS.md. O perfil do projeto (fonte da verdade) está injetado abaixo. Quando a skill citar outra skill pelo nome, ative essa skill.
+
+Argumentos informados pelo usuário (podem estar vazios):
+{{args}}
+
+--- Perfil do projeto (.agents/project-profile.md) ---
+@{.agents/project-profile.md}
+
+--- Skill "corrigir" (.agents/skills/corrigir/SKILL.md) ---
+@{.agents/skills/corrigir/SKILL.md}
+"""

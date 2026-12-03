@@ -1,0 +1,14 @@
+description = "Cria testes de API para um endpoint na stack do projeto (Karate, REST Assured, Postman, pytest) com schema e massa"
+prompt = """
+Execute o comando "novo-teste-api" deste projeto, seguindo as instruções da skill abaixo ao pé da letra.
+Antes, siga o AGENTS.md. O perfil do projeto (fonte da verdade) está injetado abaixo. Quando a skill citar outra skill pelo nome, ative essa skill.
+
+Argumentos informados pelo usuário (podem estar vazios):
+{{args}}
+
+--- Perfil do projeto (.agents/project-profile.md) ---
+@{.agents/project-profile.md}
+
+--- Skill "novo-teste-api" (.agents/skills/novo-teste-api/SKILL.md) ---
+@{.agents/skills/novo-teste-api/SKILL.md}
+"""

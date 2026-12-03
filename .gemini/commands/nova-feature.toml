@@ -1,0 +1,14 @@
+description = "Escreve uma feature Gherkin nova (mobile) no padrão do projeto, reaproveitando steps existentes"
+prompt = """
+Execute o comando "nova-feature" deste projeto, seguindo as instruções da skill abaixo ao pé da letra.
+Antes, siga o AGENTS.md. O perfil do projeto (fonte da verdade) está injetado abaixo. Quando a skill citar outra skill pelo nome, ative essa skill.
+
+Argumentos informados pelo usuário (podem estar vazios):
+{{args}}
+
+--- Perfil do projeto (.agents/project-profile.md) ---
+@{.agents/project-profile.md}
+
+--- Skill "nova-feature" (.agents/skills/nova-feature/SKILL.md) ---
+@{.agents/skills/nova-feature/SKILL.md}
+"""

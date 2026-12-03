@@ -1,0 +1,14 @@
+description = "Projeta os testes de uma história/requisito com técnicas formais, gera matriz de rastreabilidade, casos priorizados e decisão de automação (API, mobile, web, performance ou manual)"
+prompt = """
+Execute o comando "projetar-testes" deste projeto, seguindo as instruções da skill abaixo ao pé da letra.
+Antes, siga o AGENTS.md. O perfil do projeto (fonte da verdade) está injetado abaixo. Quando a skill citar outra skill pelo nome, ative essa skill.
+
+Argumentos informados pelo usuário (podem estar vazios):
+{{args}}
+
+--- Perfil do projeto (.agents/project-profile.md) ---
+@{.agents/project-profile.md}
+
+--- Skill "projetar-testes" (.agents/skills/projetar-testes/SKILL.md) ---
+@{.agents/skills/projetar-testes/SKILL.md}
+"""

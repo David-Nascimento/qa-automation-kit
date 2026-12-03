@@ -1,0 +1,14 @@
+description = "Gera o relatório de casos de teste em Markdown a partir de todas as features (mobile e Karate)"
+prompt = """
+Execute o comando "documentar-features" deste projeto, seguindo as instruções da skill abaixo ao pé da letra.
+Antes, siga o AGENTS.md. O perfil do projeto (fonte da verdade) está injetado abaixo. Quando a skill citar outra skill pelo nome, ative essa skill.
+
+Argumentos informados pelo usuário (podem estar vazios):
+{{args}}
+
+--- Perfil do projeto (.agents/project-profile.md) ---
+@{.agents/project-profile.md}
+
+--- Skill "documentar-features" (.agents/skills/documentar-features/SKILL.md) ---
+@{.agents/skills/documentar-features/SKILL.md}
+"""

@@ -1,0 +1,14 @@
+description = "Roda o quality gate e a revisão completa (Gherkin, Page Objects, Karate) nos arquivos alterados"
+prompt = """
+Execute o comando "revisar" deste projeto, seguindo as instruções da skill abaixo ao pé da letra.
+Antes, siga o AGENTS.md. O perfil do projeto (fonte da verdade) está injetado abaixo. Quando a skill citar outra skill pelo nome, ative essa skill.
+
+Argumentos informados pelo usuário (podem estar vazios):
+{{args}}
+
+--- Perfil do projeto (.agents/project-profile.md) ---
+@{.agents/project-profile.md}
+
+--- Skill "revisar" (.agents/skills/revisar/SKILL.md) ---
+@{.agents/skills/revisar/SKILL.md}
+"""
