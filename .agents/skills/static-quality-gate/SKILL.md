@@ -139,3 +139,5 @@ Instalação: `npm i -D gherkin-lint`.
 1. Leia a seção marcada `❌` na saída.
 2. Corrija a causa (não desabilite o cop/regra sem justificativa no PR).
 3. Rode o gate de novo até ficar `✅`.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:f091a52fda -->

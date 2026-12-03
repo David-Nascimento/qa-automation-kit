@@ -72,3 +72,5 @@ Cada comando é uma **skill de mesmo nome** em `.agents/skills/<nome>/SKILL.md` 
 1. `/projetar-testes` → documento de design (regras, casos, prioridade, nível de automação)
 2. `/nova-feature` (mobile), `/novo-teste-api` (Karate ou outra stack de API), `/novo-teste-web` e `/novo-teste-performance` a partir da seção "Cenários a automatizar"
 3. `/revisar` antes do PR · `/revisar-cobertura` para auditar o que já existe · `/documentar-features` para gerar o relatório de casos a partir de todas as features
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:81f889c68e -->

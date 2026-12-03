@@ -37,3 +37,5 @@ Formato do `revisor-qa-geral`, com trechos corrigidos no bloco da linguagem (```
 
 ## Ao criar testes de um endpoint novo
 Se existir design de teste (skill `design-de-teste`), use os casos `API` + `Automatizar = Sim` como lista, preservando o ID do caso. Sem design e sendo história nova, pergunte se quer rodar `/projetar-testes` antes. Peça (ou leia do OpenAPI do repositório) método, path, payload e respostas esperadas. Gere: teste feliz + negativos principais, schema/modelo e massa.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:042739dc07 -->

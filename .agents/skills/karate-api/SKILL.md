@@ -186,3 +186,5 @@ Execução: `mvn test -Dkarate.env=hml -Dkarate.options="--tags @smoke"`.
 - [ ] Cenários independentes (cada um cria o que consulta/apaga).
 - [ ] Sem `print` esquecido, sem `@wip`/`@focus`.
 - [ ] Features utilitárias marcadas com `@ignore`.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:9284de5909 -->

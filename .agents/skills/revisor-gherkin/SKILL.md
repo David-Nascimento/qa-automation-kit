@@ -39,3 +39,5 @@ Sugerido: Quando ele faz login com credenciais válidas
 - Karate: palavras‑chave em inglês, títulos em português, e o foco é o contrato da API (o Gherkin do Karate é técnico por natureza — não exija linguagem de negócio nos passos `* def`/`match`, mas exija títulos de cenário claros e de negócio).
 - Nunca invente regra de negócio. Se o cenário é ambíguo, pergunte.
 - Só edite arquivos quando o usuário pedir explicitamente.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:94ad37a9c3 -->

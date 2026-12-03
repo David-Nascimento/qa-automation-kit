@@ -1,5 +1,7 @@
 # Contribuindo
 
+> O kit é proprietário. Contribuições são aceitas apenas se você concordar que o autor passa a deter os direitos sobre o que enviar (cessão ao autor).
+
 Obrigado por ajudar! Regras curtas:
 
 1. Abra uma issue antes de mudanças grandes.

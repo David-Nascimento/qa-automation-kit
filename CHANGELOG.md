@@ -4,6 +4,12 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); 
 
 ## [Não lançado]
 
+## [1.1.0] - 2026-12-03
+### Alterado
+- Licença passa de MIT para **proprietária** (veja `LICENSE`). Versões 1.0.0 e anteriores seguem sob MIT para quem já as obteve.
+### Adicionado
+- Identificadores de autoria (marca d'água) nos arquivos de conteúdo para rastrear cópias.
+
 ## [1.0.0] - 2026-12-03
 ### Adicionado
 - 27 skills em `.agents/skills/` (10 de conhecimento, 8 `revisor-*`, 9 só-comando).
@@ -11,6 +17,6 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); 
 - `AGENTS.md` como fonte única; `GEMINI.md` importa via `@AGENTS.md`.
 - `quality_gate.sh` (mobile, Karate, web, API, performance, segredos) e `gerar_relatorio.rb`.
 - Documentação: `README.md`, `GUIA-RAPIDO.md`, `docs/EXEMPLOS.md`, `docs/ESTRUTURA.md` com diagramas.
-- `LICENSE` (MIT), `CONTRIBUTING.md`, `SECURITY.md`, templates de issue/PR.
+- `LICENSE` (MIT, substituída na 1.1.0), `CONTRIBUTING.md`, `SECURITY.md`, templates de issue/PR.
 - `exemplos/projeto-bom` e `exemplos/projeto-ruim` para testar o gate.
 - CI do próprio kit (`.github/workflows/ci.yml`).

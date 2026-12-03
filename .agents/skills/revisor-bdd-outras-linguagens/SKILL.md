@@ -38,3 +38,5 @@ Formato do `revisor-qa-geral`, com trechos corrigidos no bloco da linguagem (```
 
 ## Ao criar código novo
 Parta da lista de passos novos da feature, reaproveite os existentes e gere só os steps necessários; locators/endpoints não confirmados ficam marcados com `TODO`. Nunca invente nome de classe, método ou fixture como se existisse.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:350ab8816b -->

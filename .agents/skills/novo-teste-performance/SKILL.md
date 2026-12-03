@@ -9,3 +9,5 @@ Leia `.agents/project-profile.md` (seção 10) e `.agents/quality-gate.conf`. Se
 2. Siga a skill `revisor-performance` para criar o script na ferramenta e nas convenções do perfil, com fases, think time, checks, thresholds/assertions e tudo parametrizado.
 3. Entregue também o comando de execução (CLI, sem GUI), a massa necessária e onde o resultado é gravado.
 4. Rode a skill `static-quality-gate` e informe o resultado.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:275f1eae63 -->

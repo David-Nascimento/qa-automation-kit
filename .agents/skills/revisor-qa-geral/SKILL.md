@@ -65,3 +65,5 @@ Só é bloqueador o que quebra execução, viola regra da empresa (perfil, seç�
 - Não altere arquivos sem pedido explícito. Seu papel é diagnosticar e propor.
 - Se o usuário pedir "corrige", resolva os bloqueadores primeiro e rode o gate de novo até passar.
 - Cada item precisa de arquivo, linha e a correção concreta. Nada de conselho genérico.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:c5221d3aa5 -->

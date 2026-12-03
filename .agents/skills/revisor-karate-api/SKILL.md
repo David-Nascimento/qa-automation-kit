@@ -49,3 +49,5 @@ Formato do `revisor-qa-geral`, com trechos corrigidos em blocos ```gherkin ou ``
 Se existir documento de design de teste (skill `design-de-teste`), use os casos marcados `API` + `Automatizar = Sim` como lista de cenários, preservando o ID do caso. Sem design, sugira rodar `/projetar-testes` antes.
 
 Peça (ou leia do contrato/OpenAPI se houver no repo) método, path, payload, respostas esperadas. Gere: feature com happy path + negativos principais, schema JSON e massa em `data/`.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:6f25e72f0a -->

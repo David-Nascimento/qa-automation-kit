@@ -25,3 +25,5 @@ Passos:
 5. Preencha `.agents/project-profile.md` (status `rascunho`) e ajuste `.agents/quality-gate.conf` com os caminhos reais: `FEATURES_DIRS`, `PAGES_DIRS`, `STEPS_DIRS`, `SUPPORT_DIRS`, `EXTRA_RUBY_DIRS` (pasta de helpers globais), `FILE_NAMING`, `PUTS_POLICY`. Sem Karate no repositório: seção 4 = `nenhum` e `KARATE_ROOT` vazio.
 6. Rode `bash .agents/skills/static-quality-gate/scripts/quality_gate.sh` e reporte quantas falhas existem hoje (dívida legada), sem corrigir. Se houver dívida, **sugira** (não execute) congelá-la com `--baseline`, para o gate bloquear só problemas novos.
 7. Responda neste formato fixo: **Arquitetura** (stacks encontradas; pastas, mecanismo das pages, idioma, nomes) · **Divergências** (tabela: item | skill assume | projeto real | ação feita) · **Dívida legada** (nº por regra) · **Perguntas pendentes** (só o que o código não revela).
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:42d231fefc -->

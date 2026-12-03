@@ -65,3 +65,5 @@ Se o projeto escreve web em Cucumber/Behave, aplique a skill `gherkin-bdd` aos `
 - [ ] URL/credenciais via config; sessão de login reutilizada.
 - [ ] Teste independente, com massa própria.
 - [ ] Título descreve contexto + resultado esperado.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:5d5b62a439 -->

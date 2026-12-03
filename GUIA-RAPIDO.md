@@ -83,3 +83,5 @@ Ajustes comuns no `.agents/quality-gate.conf`:
 - [ ] `/revisar` sem bloqueadores
 - [ ] Nenhum segredo, nenhuma regra desligada, nenhuma baseline nova sem justificativa
 - [ ] Testes novos rodaram de verdade (não só passaram no gate)
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:ac7e3d8244 -->

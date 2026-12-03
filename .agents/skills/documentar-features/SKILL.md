@@ -87,3 +87,5 @@ Veja `exemplo/relatorio-exemplo.md` nesta pasta.
 - [ ] Sem avisos de entradas obsoletas no `enriquecimento.json`.
 - [ ] IDs estáveis (tag) quando o time precisa rastrear casos.
 - [ ] Relatório gerado de novo após qualquer mudança nas features.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:a24e6c6b49 -->

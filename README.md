@@ -1,10 +1,12 @@
 # Kit de IA para Automação de Testes (Ruby/Appium, Karate, Web, API, Performance e BDD)
 
 [![CI](https://github.com/David-Nascimento/qa-automation-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/David-Nascimento/qa-automation-kit/actions/workflows/ci.yml)
-[![Licença: MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-green.svg)](LICENSE)
-[![Versão](https://img.shields.io/badge/vers%C3%A3o-1.0.0-blue.svg)](CHANGELOG.md)
+[![Licença: Proprietária](https://img.shields.io/badge/licen%C3%A7a-propriet%C3%A1ria-red.svg)](LICENSE)
+[![Versão](https://img.shields.io/badge/vers%C3%A3o-1.1.0-blue.svg)](CHANGELOG.md)
 
 > **Em 3 linhas:** 27 skills e 10 comandos para o Gemini CLI/Antigravity criarem e revisarem testes (mobile, API, web, performance) **no padrão do seu projeto**, com um *quality gate* em shell que reprova `sleep`, `@wip`, URL fixa e segredo vazado. Sem dependência de fornecedor: é só Markdown + 1 script shell + 1 Ruby.
+
+> ⚠️ **Licença proprietária (a partir da v1.1.0).** Uso conforme o [LICENSE](LICENSE); cópia, redistribuição e uso para treinar IA exigem autorização do autor.
 
 **Começo rápido** (na raiz do seu repositório de testes):
 ```bash
@@ -60,7 +62,7 @@ Skills e comandos em Markdown para **Gemini CLI** e **Antigravity** ajudarem a p
 | [docs/EXEMPLOS.md](docs/EXEMPLOS.md) | Passo a passo com o resultado esperado de cada comando |
 | [docs/ESTRUTURA.md](docs/ESTRUTURA.md) | Estado atual do kit com árvores em imagem: estrutura, skills por tipo, mapa por frente e fluxo |
 | [exemplos/](exemplos/README.md) | Projeto bom (aprovado) e ruim (reprovado) para testar o quality gate |
-| [CONTRIBUTING.md](CONTRIBUTING.md) · [CHANGELOG.md](CHANGELOG.md) · [SECURITY.md](SECURITY.md) · [LICENSE](LICENSE) | Como contribuir, histórico de versões, segurança e licença (MIT) |
+| [CONTRIBUTING.md](CONTRIBUTING.md) · [CHANGELOG.md](CHANGELOG.md) · [SECURITY.md](SECURITY.md) · [LICENSE](LICENSE) | Como contribuir, histórico de versões, segurança e licença (proprietária) |
 
 ## 2. Pré-requisitos
 
@@ -332,3 +334,5 @@ No CI, rode o mesmo script em um job **antes** dos jobs que sobem device farm ou
 - O `/documentar-features` lê as `.feature` das raízes mobile (`RUBY_ROOT`), Karate (`KARATE_ROOT`), web (`WEB_ROOT`) e API em outras stacks (`API_ALT_ROOT`). Testes **sem Gherkin** (specs Playwright/Cypress, pytest, REST Assured sem Cucumber, coleções Postman, k6/JMeter) **não entram** no relatório.
 - Os exemplos de código das stacks novas ilustram princípios; confirme sintaxe e versão da ferramenta no projeto antes de copiar.
 - As skills orientam e padronizam; a **qualidade final depende do perfil estar preenchido** e confirmado. Revise o que a IA gerar antes de commitar.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:60a43b9d57 -->

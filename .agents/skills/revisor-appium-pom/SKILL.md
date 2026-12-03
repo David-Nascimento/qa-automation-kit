@@ -45,3 +45,5 @@ Mesmo formato do `revisor-qa-geral`: Bloqueadores e Melhorias, com `arquivo:linh
 
 ## Ao criar código novo
 Gere a page, os steps e (se faltar) os locators marcados com `# TODO: confirmar locator no Appium Inspector`. Nunca invente um id como se fosse real sem marcar.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:a954b79e01 -->

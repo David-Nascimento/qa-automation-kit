@@ -178,3 +178,5 @@ at_exit { $driver&.quit }
 - [ ] Nenhum `sleep`, `expect`, `puts` ou `binding.pry` em pages.
 - [ ] Steps ≤ ~5 linhas, sem driver direto.
 - [ ] RuboCop limpo.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:6bfd5f2358 -->

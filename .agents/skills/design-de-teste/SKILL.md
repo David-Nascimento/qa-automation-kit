@@ -133,3 +133,5 @@ R1 → CT-01, CT-02, CT-03 · R2 → ... (toda regra precisa de ao menos 1 caso;
 - [ ] Sem repetição da mesma regra em camadas diferentes.
 - [ ] Checklists de plataforma aplicados só onde fazem sentido.
 - [ ] Títulos de cenário já seguem o padrão do `gherkin-bdd`.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:4714bbe21a -->

@@ -161,3 +161,5 @@ Feature: Gestão de usuários - API /usuarios
 - [ ] Tags obrigatórias da empresa presentes (perfil); nenhuma tag proibida.
 - [ ] Sem dados sensíveis reais.
 - [ ] Indentação de 2 espaços, tabelas alinhadas, sem espaço no fim da linha.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:c221a177dd -->

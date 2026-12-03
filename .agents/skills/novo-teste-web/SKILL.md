@@ -9,3 +9,5 @@ Leia `.agents/project-profile.md` (seção 8) e `.agents/quality-gate.conf`. Se 
 2. Siga a skill `revisor-web-e2e` para criar o teste da jornada descrita pelo usuário, conforme a skill `web-e2e` e a ferramenta/convenções do perfil. Se o projeto escreve web em Gherkin (Cucumber/Behave), escreva a `.feature` com `revisor-gherkin` e os steps com `revisor-bdd-outras-linguagens`.
 3. Reaproveite Page Objects, fixtures e steps existentes; liste o que é novo. Locators não confirmados ficam marcados com `TODO`.
 4. Rode a skill `static-quality-gate` e informe o resultado.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:b5a1d6604f -->

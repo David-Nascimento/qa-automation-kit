@@ -13,3 +13,5 @@ Siga a skill `design-de-teste` para o requisito informado pelo usuário (texto d
 6. Pergunte se deve seguir para a escrita: `/nova-feature` (mobile), `/novo-teste-api` (API), `/novo-teste-web` (web) e `/novo-teste-performance` (carga), usando a seção "Cenários a automatizar" do documento.
 
 Não escreva `.feature` neste comando.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:8c21134ca0 -->

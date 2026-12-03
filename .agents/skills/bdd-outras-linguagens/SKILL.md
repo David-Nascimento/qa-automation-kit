@@ -39,3 +39,5 @@ Detalhes por stack em `references/` (leia só a do projeto): `references/cucumbe
 - [ ] Hooks só de ciclo de vida; evidência na falha.
 - [ ] Sem espera fixa, sem debug, sem `@wip`/`@focus`.
 - [ ] Dry-run limpo (sem steps indefinidos/ambíguos).
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:87f0319cf6 -->

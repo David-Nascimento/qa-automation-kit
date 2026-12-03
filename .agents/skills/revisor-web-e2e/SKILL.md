@@ -40,3 +40,5 @@ Mesmo formato do `revisor-qa-geral`: Bloqueadores e Melhorias, com `arquivo:linh
 
 ## Ao criar código novo
 Gere page, teste e (se faltar) os locators marcados com `// TODO: confirmar locator` (ou o comentário da linguagem). Nunca invente um `data-testid` como se existisse sem marcar. Se existir design de teste (skill `design-de-teste`), use os casos `Web` (ou `Mobile` aplicável ao navegador) + `Automatizar = Sim`, preservando o ID do caso.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:faa6b8ebe8 -->

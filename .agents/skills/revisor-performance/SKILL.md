@@ -38,3 +38,5 @@ Siga a "Leitura obrigatória" e a "Hierarquia de decisão" do `AGENTS.md`: o per
 
 ## Saída
 Formato do `revisor-qa-geral`, com trechos corrigidos em bloco ```javascript (k6) ou XML (JMeter) e as perguntas em aberto (SLO, volume, ambiente) numa seção final.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:e7bd9829d0 -->

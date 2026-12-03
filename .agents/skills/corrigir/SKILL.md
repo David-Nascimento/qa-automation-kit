@@ -9,3 +9,5 @@ description: Corrige os bloqueadores do quality gate e roda de novo até passar
 4. Se a correção exigir decisão de negócio (por exemplo, o resultado esperado de um cenário sem `Então`), pare e pergunte.
 5. Rode o gate de novo. Repita no máximo **3 vezes**; se ainda restarem bloqueadores, pare e reporte quais sobraram e por quê.
 6. Mostre o diff resumido (`git diff --stat` e as mudanças relevantes; sem git, liste os arquivos alterados) e o resultado final do gate.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:b6a016df2d -->

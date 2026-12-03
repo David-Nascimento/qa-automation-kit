@@ -43,3 +43,5 @@ Casos, limites e prioridade vêm da skill `design-de-teste` (use os casos `API` 
 - [ ] Massa própria e única; testes independentes e sem ordem implícita.
 - [ ] Timeout definido; autenticação em um ponto único.
 - [ ] Execução em CI com relatório JUnit.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:6550a776a1 -->

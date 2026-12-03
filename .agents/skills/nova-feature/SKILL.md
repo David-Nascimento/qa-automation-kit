@@ -10,3 +10,5 @@ Leia `.agents/project-profile.md` e `.agents/quality-gate.conf`. Se o repositór
 3. Reaproveite passos que já existem nos step definitions do projeto.
 4. Liste os passos novos e, se o usuário confirmar, use a skill `revisor-appium-pom` para gerar steps e page.
 5. Rode a skill `static-quality-gate` e informe o resultado. Se os steps novos ainda não foram implementados, avise que o `cucumber --dry-run` do gate vai acusar "indefinidos" até que existam.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:fcab1e4578 -->

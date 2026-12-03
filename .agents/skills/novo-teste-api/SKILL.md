@@ -10,3 +10,5 @@ Leia `.agents/project-profile.md` (seções 4 e 9) e `.agents/quality-gate.conf`
 
 Gere happy path, negativos principais (400/401/404/409/422 aplicáveis), schema/modelo e massa nos locais e padrões do perfil. Se existir design de teste, parta dos casos `API` + `Automatizar = Sim`.
 Ao final, rode a skill `static-quality-gate`.
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:537dc955b1 -->

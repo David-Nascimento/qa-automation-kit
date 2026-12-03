@@ -1,21 +1,46 @@
-MIT License
+QA AUTOMATION KIT — LICENÇA PROPRIETÁRIA / PROPRIETARY LICENSE
 
-Copyright (c) 2026 David Nascimento
+Copyright (c) 2026 David Nascimento. Todos os direitos reservados.
+Copyright (c) 2026 David Nascimento. All rights reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+PT-BR
+Este software e sua documentação (o "Kit") são propriedade exclusiva do autor.
+Nenhuma licença é concedida, expressa ou implícita, além do que está escrito abaixo.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+1. Uso permitido: o titular de uma licença adquirida diretamente do autor ou de um
+   marketplace autorizado (ex.: Agensi) pode usar o Kit internamente, em seus próprios
+   projetos de teste.
+2. Proibido, sem autorização prévia e por escrito do autor: copiar, redistribuir,
+   publicar, sublicenciar, revender, alugar, hospedar publicamente, incluir em outro
+   produto ou serviço, ou criar obras derivadas para distribuição; remover avisos de
+   direitos autorais ou identificadores; usar o conteúdo para treinar ou ajustar modelos
+   de IA ou compor bases de conhecimento destinadas a terceiros.
+3. A visualização do repositório, quando disponível, não concede licença de uso.
+4. O Kit é fornecido "no estado em que se encontra", sem garantias de qualquer tipo.
+   O autor não responde por danos decorrentes do uso.
+5. A violação encerra automaticamente qualquer permissão e sujeita o infrator às
+   medidas legais cabíveis (incluindo notificação DMCA e ações civis).
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+Contato para licenciamento: https://github.com/David-Nascimento
+
+EN
+This software and its documentation (the "Kit") are the exclusive property of the author.
+No license is granted, express or implied, beyond what is stated below.
+
+1. Permitted use: a licensee who obtained the Kit directly from the author or from an
+   authorized marketplace (e.g., Agensi) may use it internally in their own test projects.
+2. Prohibited without the author's prior written consent: copying, redistributing,
+   publishing, sublicensing, reselling, renting, publicly hosting, bundling into another
+   product or service, or creating derivative works for distribution; removing copyright
+   notices or identifiers; using the content to train or fine-tune AI models or to build
+   knowledge bases for third parties.
+3. Viewing the repository, where available, does not grant any right of use.
+4. The Kit is provided "as is", without warranty of any kind. The author is not liable
+   for damages arising from its use.
+5. Any breach automatically terminates all permissions and exposes the infringer to
+   applicable legal remedies (including DMCA notices and civil actions).
+
+Versões anteriores à 1.1.0 foram publicadas sob licença MIT; cópias obtidas sob aquela
+licença continuam regidas por ela. Versões a partir da 1.1.0 são regidas por este arquivo.
+Releases before 1.1.0 were published under the MIT License; copies obtained under it remain
+governed by it. Releases from 1.1.0 on are governed by this file.

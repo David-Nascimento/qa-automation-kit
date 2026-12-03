@@ -42,3 +42,5 @@ O design pode seguir a skill `design-de-teste` (regras = SLOs; casos = cenários
 - [ ] Massa suficiente e parametrizada.
 - [ ] Execução em CLI; resultado exportado.
 - [ ] Ambiente autorizado (não produção).
+
+<!-- qa-automation-kit © 2026 David Nascimento · todos os direitos reservados · id:29defb9165 -->
