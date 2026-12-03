@@ -4,6 +4,14 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); 
 
 ## [Não lançado]
 
+## [1.1.1] - 2026-12-03
+### Corrigido
+- Referência quebrada em `projetar-testes` (caminho de `tecnicas.md`).
+### Alterado
+- Termos internos ("empresa") generalizados para "equipe" nas skills e na documentação.
+### Adicionado
+- `.gitignore`.
+
 ## [1.1.0] - 2026-12-03
 ### Alterado
 - Licença passa de MIT para **proprietária** (veja `LICENSE`). Versões 1.0.0 e anteriores seguem sob MIT para quem já as obteve.

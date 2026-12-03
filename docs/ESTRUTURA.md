@@ -78,7 +78,7 @@ Antes de qualquer tarefa o assistente lê `AGENTS.md`, o perfil, a skill da áre
 
 ## 5. Arquivos de configuração
 
-**`.agents/project-profile.md`** (seções): 1 arquivos gerados pelo scaffold · 2 Mobile · 3 Gherkin · 4 API Karate · 5 regras da empresa · 6 exemplos de referência · 7 design de teste · 8 Web E2E · 9 API outras stacks · 10 Performance · 11 BDD em outras linguagens. As seções 8 a 11 valem `nenhum` quando a stack não existe.
+**`.agents/project-profile.md`** (seções): 1 arquivos gerados pelo scaffold · 2 Mobile · 3 Gherkin · 4 API Karate · 5 regras da equipe · 6 exemplos de referência · 7 design de teste · 8 Web E2E · 9 API outras stacks · 10 Performance · 11 BDD em outras linguagens. As seções 8 a 11 valem `nenhum` quando a stack não existe.
 
 **`.agents/quality-gate.conf`** (grupos de variáveis): Mobile (`RUBY_ROOT`, `FEATURES_DIRS`, `PAGES_DIRS`, `STEPS_DIRS`...) · API Karate (`KARATE_ROOT`...) · Web (`WEB_*`) · API outras stacks (`API_ALT_*`) · Performance (`PERF_*`) · regras (`FORBIDDEN_TAGS`, `ALLOW_XPATH`, `PUTS_POLICY`, `PAGE_ASSERTS`...) · segredos (`SECRETS_SCAN`, `SECRETS_POLICY`) · ferramentas externas (`GITLEAKS_*`, `AUDIT_POLICY`) · baseline (`BASELINE_FILE`).
 

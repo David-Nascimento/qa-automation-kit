@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/David-Nascimento/qa-automation-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/David-Nascimento/qa-automation-kit/actions/workflows/ci.yml)
 [![Licença: Proprietária](https://img.shields.io/badge/licen%C3%A7a-propriet%C3%A1ria-red.svg)](LICENSE)
-[![Versão](https://img.shields.io/badge/vers%C3%A3o-1.1.0-blue.svg)](CHANGELOG.md)
+[![Versão](https://img.shields.io/badge/vers%C3%A3o-1.1.1-blue.svg)](CHANGELOG.md)
 
 > **Em 3 linhas:** 27 skills e 10 comandos para o Gemini CLI/Antigravity criarem e revisarem testes (mobile, API, web, performance) **no padrão do seu projeto**, com um *quality gate* em shell que reprova `sleep`, `@wip`, URL fixa e segredo vazado. Sem dependência de fornecedor: é só Markdown + 1 script shell + 1 Ruby.
 
@@ -17,7 +17,7 @@ git clone --depth 1 https://github.com/David-Nascimento/qa-automation-kit /tmp/k
 Quer ver o gate funcionando antes? Veja [`exemplos/`](exemplos/README.md) (um projeto aprovado e um reprovado).
 
 
-Skills e comandos em Markdown para **Gemini CLI** e **Antigravity** ajudarem a projetar, escrever, revisar e documentar testes, mantendo o projeto no padrão da empresa, com Gherkin bem escrito e sem falhas estáticas. Cobre mobile (Ruby + Appium), API (Karate, REST Assured, Postman, pytest), web E2E (Playwright, Cypress, Selenium), performance (k6, JMeter) e BDD em outras linguagens (Cucumber-JVM, Cucumber.js, Behave, pytest-bdd): o repositório usa **só as stacks que tem**, declaradas no perfil. Tudo é Markdown, um script shell e um script Ruby: independe de fornecedor de IA.
+Skills e comandos em Markdown para **Gemini CLI** e **Antigravity** ajudarem a projetar, escrever, revisar e documentar testes, mantendo o projeto no padrão da sua equipe, com Gherkin bem escrito e sem falhas estáticas. Cobre mobile (Ruby + Appium), API (Karate, REST Assured, Postman, pytest), web E2E (Playwright, Cypress, Selenium), performance (k6, JMeter) e BDD em outras linguagens (Cucumber-JVM, Cucumber.js, Behave, pytest-bdd): o repositório usa **só as stacks que tem**, declaradas no perfil. Tudo é Markdown, um script shell e um script Ruby: independe de fornecedor de IA.
 
 > **Com pressa?** Leia o [GUIA-RAPIDO.md](GUIA-RAPIDO.md): recomendações e rotina diária numa página. Exemplos de saída de cada comando: [docs/EXEMPLOS.md](docs/EXEMPLOS.md).
 
@@ -51,7 +51,7 @@ Skills e comandos em Markdown para **Gemini CLI** e **Antigravity** ajudarem a p
               /revisar-cobertura (auditar lacunas)   ·   /documentar-features (relatório de casos)
 ```
 
-**Princípio central:** o projeto é gerado por um scaffold da empresa. O kit **não impõe estrutura**: tudo que é específico do projeto fica em `.agents/project-profile.md` e `.agents/quality-gate.conf`, e eles **vencem** qualquer exemplo das skills.
+**Princípio central:** o projeto é gerado por um scaffold da sua equipe. O kit **não impõe estrutura**: tudo que é específico do projeto fica em `.agents/project-profile.md` e `.agents/quality-gate.conf`, e eles **vencem** qualquer exemplo das skills.
 
 **Onde ler o quê**
 
@@ -107,7 +107,7 @@ exemplos/                      # projeto-bom e projeto-ruim para testar o qualit
 .github/                       # CI do kit, templates de issue e de PR
 LICENSE · VERSION · CHANGELOG.md · CONTRIBUTING.md · SECURITY.md · .gitleaks.toml
 .agents/
-├── project-profile.md         # perfil do scaffold da empresa (fonte da verdade)
+├── project-profile.md         # perfil do scaffold da sua equipe (fonte da verdade)
 ├── quality-gate.conf          # caminhos e regras do quality gate
 ├── skills/
 │   ├── design-de-teste/       # técnicas de design de teste (+ references/tecnicas.md)
@@ -132,7 +132,7 @@ LICENSE · VERSION · CHANGELOG.md · CONTRIBUTING.md · SECURITY.md · .gitleak
 ### Os dois arquivos que adaptam o kit ao seu projeto
 | Arquivo | O que guarda |
 |---|---|
-| `.agents/project-profile.md` | Caminhos, classe base das pages, formato de locators, métodos de espera, tags obrigatórias, regras da empresa, arquivos de referência, padrões de design de teste. Campos `PREENCHER` ainda não foram confirmados. |
+| `.agents/project-profile.md` | Caminhos, classe base das pages, formato de locators, métodos de espera, tags obrigatórias, regras da equipe, arquivos de referência, padrões de design de teste. Campos `PREENCHER` ainda não foram confirmados. |
 | `.agents/quality-gate.conf` | Pastas de features/pages/steps, raiz do Karate, tag obrigatória, tags proibidas, nível do xpath. Lido pelo gate e pelo relatório. |
 
 ### Stacks opcionais (web, API alternativa, performance, BDD em outras linguagens)

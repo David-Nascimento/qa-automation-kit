@@ -48,14 +48,14 @@ Siga a "Leitura obrigatória" e a "Hierarquia de decisão" do `AGENTS.md`: o per
 ```
 
 ## Critérios de bloqueador
-Só é bloqueador o que quebra execução, viola regra da empresa (perfil, seção 5) ou está na lista abaixo (princípios 4, 6 e 7 do `AGENTS.md`). Diferença de estilo em relação aos exemplos das skills, e princípio das skills que conflite com o scaffold, **não** são bloqueadores: reporte como Melhoria/sugestão, conforme a hierarquia do `AGENTS.md`.
+Só é bloqueador o que quebra execução, viola regra da equipe (perfil, seção 5) ou está na lista abaixo (princípios 4, 6 e 7 do `AGENTS.md`). Diferença de estilo em relação aos exemplos das skills, e princípio das skills que conflite com o scaffold, **não** são bloqueadores: reporte como Melhoria/sugestão, conforme a hierarquia do `AGENTS.md`.
 - Ofensas do RuboCop segundo o `.rubocop.yml` do próprio projeto.
 - Steps indefinidos, ambíguos ou pendentes no `cucumber --dry-run --strict`.
 - `@wip`, `@focus`, `binding.pry`, `byebug`, `debugger`, `sleep` em pages/steps.
 - Cenário sem `Então`/`Then` (sem verificação).
 - Karate com URL/token hardcoded, sem `status`, ou sem validação do corpo (schema, quando o projeto usa schemas — perfil, seção 4).
 - Título de Funcionalidade ou Cenário duplicado.
-- Falta de tag obrigatória definida pela empresa (perfil, seção 3).
+- Falta de tag obrigatória definida pela equipe (perfil, seção 3).
 - Web: espera fixa (`waitForTimeout`, `cy.wait(<ms>)`, `Thread.sleep`, `time.sleep`), `.only`/`fit`, `debugger`/`page.pause()`, URL ou credencial hardcoded.
 - API em outras stacks: URL/token/senha hardcoded, teste sem `status` ou sem validação do corpo.
 - Performance: script sem critério de aprovação (thresholds/assertions), host/URL/credencial hardcoded, alvo em produção sem autorização registrada no perfil.

@@ -3,7 +3,7 @@ name: design-de-teste
 description: Projeta testes a partir de requisitos (história de usuário, critérios de aceite, regra de negócio, contrato/Swagger) usando técnicas formais (partição de equivalência, valor limite, tabela de decisão, transição de estado, pairwise, risco). Gera matriz de rastreabilidade, casos priorizados e a decisão de nível de automação (API, mobile, web, performance ou manual). Use antes de escrever .feature, ao receber uma história nova, ou ao avaliar cobertura.
 ---
 
-> **Antes de usar esta skill, leia `.agents/project-profile.md`** (seção 7 — Design de teste, e seção 3 — tags). Local de entrega, ferramenta de gestão de testes, tags obrigatórias e matriz de risco da empresa vêm de lá e vencem os padrões abaixo.
+> **Antes de usar esta skill, leia `.agents/project-profile.md`** (seção 7 — Design de teste, e seção 3 — tags). Local de entrega, ferramenta de gestão de testes, tags obrigatórias e matriz de risco da equipe vêm de lá e vencem os padrões abaixo.
 
 # Design de teste
 
@@ -44,7 +44,7 @@ permissões (conceder/negar/revogar), interrupções (ligação, notificação, 
 **Performance (k6/JMeter)** — antes de casos, defina objetivo (carga, estresse, pico, soak), perfil real, SLOs (p95/p99, taxa de erro, vazão), ambiente e massa; cada cenário de carga vira um caso com critério mensurável. Nunca invente a meta: pergunta ou `ASSUMIDO`.
 
 ### 5. Priorizar por risco
-`Prioridade = Impacto × Probabilidade` (use a matriz da empresa, se o perfil tiver; senão):
+`Prioridade = Impacto × Probabilidade` (use a matriz da equipe, se o perfil tiver; senão):
 | | Impacto alto (dinheiro, dados, segurança, bloqueio de uso) | Impacto médio | Impacto baixo |
 |---|---|---|---|
 | **Falha provável** (área nova/complexa/histórico de bug) | P1 | P1 | P2 |
@@ -109,7 +109,7 @@ R1 → CT-01, CT-02, CT-03 · R2 → ... (toda regra precisa de ao menos 1 caso;
 - Cenários API → skill `revisor-karate-api` + `karate-api` (Karate) ou `revisor-api-outras-stacks` + `api-outras-stacks` (REST Assured, Postman, pytest).
 - Cenários Web → skill `revisor-web-e2e` + `web-e2e` (e `revisor-gherkin`/`revisor-bdd-outras-linguagens` se o projeto usa Gherkin no web).
 - Cenários de Performance → skill `revisor-performance` + `testes-de-performance`.
-- Preserve o **ID do caso** como tag/comentário se o perfil exigir rastreabilidade (ex.: `@CT-01`), e as tags obrigatórias da empresa.
+- Preserve o **ID do caso** como tag/comentário se o perfil exigir rastreabilidade (ex.: `@CT-01`), e as tags obrigatórias da equipe.
 
 ## Anti-padrões
 | ❌ Evite | ✅ Faça |

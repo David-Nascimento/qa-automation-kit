@@ -3,7 +3,7 @@ name: api-outras-stacks
 description: Padrão de testes de API REST com REST Assured (Java), Postman/Newman e pytest + requests (Python), para projetos que não usam Karate. Use ao criar ou revisar testes de API nessas stacks: contrato, autenticação, negativos, massa, configuração por ambiente e execução em CI.
 ---
 
-> **Antes de usar esta skill, leia `.agents/project-profile.md`** (seção 9 — API, outras stacks). Ferramenta, linguagem, caminhos, convenções e regras da empresa vêm de lá e **vencem** os exemplos. Os **princípios** valem sempre.
+> **Antes de usar esta skill, leia `.agents/project-profile.md`** (seção 9 — API, outras stacks). Ferramenta, linguagem, caminhos, convenções e regras da equipe vêm de lá e **vencem** os exemplos. Os **princípios** valem sempre.
 
 > **Guarda:** se a seção 9 do perfil estiver `nenhum`/vazia ou `API_ALT_ROOT` vazio no `quality-gate.conf`, não há API fora do Karate: informe e **pare**. Para Karate use a skill `karate-api`.
 

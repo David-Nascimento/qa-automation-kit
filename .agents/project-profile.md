@@ -1,4 +1,4 @@
-# Perfil do Projeto (gerado pelo scaffold da empresa)
+# Perfil do Projeto (gerado pelo scaffold da equipe)
 
 > **Fonte da verdade do kit.** Agents, skills e o quality gate leem este arquivo antes de qualquer ação.
 > Quando algo aqui contradiz um exemplo das skills, **este arquivo vence**.
@@ -76,7 +76,7 @@ Liste pastas/arquivos que o scaffold cria e que **não devem ser movidos, renome
 | Comando de execução local | `PREENCHER` |
 | Idioma dos títulos de Feature/Scenario | `PREENCHER` |
 
-## 5. Regras da empresa (não óbvias pelo código)
+## 5. Regras da equipe (não óbvias pelo código)
 - `PREENCHER` (ex.: "todo cenário precisa da tag do card", "não usar Scenario Outline em smoke", "locator só por accessibility id")
 
 ## 6. Exemplos de referência no repositório
@@ -94,8 +94,8 @@ Arquivos que representam o padrão ideal e devem ser imitados.
 | Formato do ID da história/card (usado em tags e nomes de arquivo) | `PREENCHER` (ex.: `PROJ-1234`) |
 | Onde salvar o design de teste | `PREENCHER` (padrão do kit: `docs/design-de-teste/<slug>.md`) |
 | Ferramenta de gestão de testes (Xray, Zephyr, TestRail, planilha...) e como casos se ligam a cenários | `PREENCHER` |
-| Matriz de risco/prioridade da empresa (nomes e critérios de P1/P2/P3 ou equivalentes) | `PREENCHER` (padrão do kit: skill `design-de-teste`, passo 5) |
-| Critério da empresa para o que entra em smoke / regressão | `PREENCHER` |
+| Matriz de risco/prioridade da equipe (nomes e critérios de P1/P2/P3 ou equivalentes) | `PREENCHER` (padrão do kit: skill `design-de-teste`, passo 5) |
+| Critério da equipe para o que entra em smoke / regressão | `PREENCHER` |
 | Plataformas e versões de SO suportadas (para pairwise e checklist mobile) | `PREENCHER` |
 | Ambientes de teste e massa disponíveis (afetam o que dá para automatizar) | `PREENCHER` |
 | Definição de pronto (DoD) de teste do time | `PREENCHER` |
@@ -147,7 +147,7 @@ Arquivos que representam o padrão ideal e devem ser imitados.
 | Ferramenta e versão | `PREENCHER` (k6 / jmeter) |
 | Pasta raiz e pasta dos scripts/planos | `PREENCHER` |
 | Ambientes permitidos para carga (e proibidos) | `PREENCHER` |
-| SLOs/metas da empresa (latência p95/p99, taxa de erro, vazão) por serviço | `PREENCHER` |
+| SLOs/metas da equipe (latência p95/p99, taxa de erro, vazão) por serviço | `PREENCHER` |
 | Perfis de carga padrão (smoke, load, stress, soak) e volumes | `PREENCHER` |
 | Massa de dados: formato, pasta, como é gerada | `PREENCHER` |
 | Parametrização (variáveis `__ENV`/`-J`) e onde ficam | `PREENCHER` |

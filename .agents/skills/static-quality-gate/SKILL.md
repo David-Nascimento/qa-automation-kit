@@ -3,7 +3,7 @@ name: static-quality-gate
 description: Checagens estáticas que mantêm o projeto de automação sem falhas antes de rodar no device ou na API (RuboCop, cucumber dry-run, lint de Gherkin, varredura de padrões proibidos, compilação Karate). Use antes de commit, PR, ou ao final de qualquer alteração em features, pages, steps ou testes Karate.
 ---
 
-> **Antes de usar esta skill, leia `.agents/project-profile.md`.** O projeto é gerado por um scaffold da empresa: caminhos, nomes de classes, formato de locators, métodos da classe base, tags e organização vêm do perfil. Os **princípios** desta skill valem sempre; os **exemplos de código e caminhos são ilustrativos** — traduza-os para a sintaxe e as convenções do scaffold. Em conflito, o perfil vence.
+> **Antes de usar esta skill, leia `.agents/project-profile.md`.** O projeto é gerado por um scaffold da equipe: caminhos, nomes de classes, formato de locators, métodos da classe base, tags e organização vêm do perfil. Os **princípios** desta skill valem sempre; os **exemplos de código e caminhos são ilustrativos** — traduza-os para a sintaxe e as convenções do scaffold. Em conflito, o perfil vence.
 
 
 # Quality Gate estático

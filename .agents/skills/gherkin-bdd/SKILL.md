@@ -3,7 +3,7 @@ name: gherkin-bdd
 description: Padrão oficial de escrita Gherkin/BDD do projeto (Cucumber mobile ou web em qualquer linguagem, e Karate). Use sempre que for criar, revisar ou reescrever arquivos .feature, ou quando o usuário pedir cenários, critérios de aceite ou "melhorar a escrita".
 ---
 
-> **Antes de usar esta skill, leia `.agents/project-profile.md`.** O projeto é gerado por um scaffold da empresa: caminhos, nomes de classes, formato de locators, métodos da classe base, tags e organização vêm do perfil. Os **princípios** desta skill valem sempre; os **exemplos de código e caminhos são ilustrativos** — traduza-os para a sintaxe e as convenções do scaffold. Em conflito, o perfil vence.
+> **Antes de usar esta skill, leia `.agents/project-profile.md`.** O projeto é gerado por um scaffold da equipe: caminhos, nomes de classes, formato de locators, métodos da classe base, tags e organização vêm do perfil. Os **princípios** desta skill valem sempre; os **exemplos de código e caminhos são ilustrativos** — traduza-os para a sintaxe e as convenções do scaffold. Em conflito, o perfil vence.
 
 
 # Padrão Gherkin do projeto
@@ -106,7 +106,7 @@ Regras: um único bloco `Quando` por cenário; `Então` obrigatório; no máximo
 - Títulos únicos no projeto.
 
 ## 5. Tags padronizadas
-> As tags obrigatórias e de execução da empresa estão no perfil (seção 3) e **substituem** esta tabela. Use-a só para o que o perfil não definir.
+> As tags obrigatórias e de execução da equipe estão no perfil (seção 3) e **substituem** esta tabela. Use-a só para o que o perfil não definir.
 
 | Tag | Uso |
 |---|---|
@@ -158,7 +158,7 @@ Feature: Gestão de usuários - API /usuarios
 - [ ] Ator consistente no arquivo (não alternar "eu" / "o usuário" / "ele").
 - [ ] Passos reaproveitam frases já existentes nos step definitions do projeto.
 - [ ] `Esquema do Cenário` apenas para variação de dados da mesma regra.
-- [ ] Tags obrigatórias da empresa presentes (perfil); nenhuma tag proibida.
+- [ ] Tags obrigatórias da equipe presentes (perfil); nenhuma tag proibida.
 - [ ] Sem dados sensíveis reais.
 - [ ] Indentação de 2 espaços, tabelas alinhadas, sem espaço no fim da linha.
 

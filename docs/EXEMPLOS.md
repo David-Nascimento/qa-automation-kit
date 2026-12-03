@@ -37,7 +37,7 @@ Em monorepo, informe a pasta: `/mapear-projeto mobile/`.
 - Nenhum arquivo fora de `.agents/` alterado.
 - Uma resposta em formato fixo: **Arquitetura** (pastas, mecanismo das pages — herança ou helpers globais —, palavras-chave do Gherkin x idioma dos passos, estilo de nomes), **Divergências** (tabela item | skill assume | projeto real | ação), **Dívida legada** (nº por regra, com sugestão de `--baseline`) e **Perguntas pendentes**.
 
-**Depois disso (você):** responda às perguntas editando o perfil (principalmente seções 3 e 5: tags obrigatórias e regras da empresa) e troque `Status` para `confirmado`.
+**Depois disso (você):** responda às perguntas editando o perfil (principalmente seções 3 e 5: tags obrigatórias e regras da equipe) e troque `Status` para `confirmado`.
 
 ---
 
@@ -191,7 +191,7 @@ Sem argumento, revisa só os arquivos alterados no git.
 - Bloqueadores: 1 | Melhorias: 1
 ```
 - Cada item traz arquivo, linha e a correção concreta.
-- **Nenhum arquivo é alterado.** Diferença de estilo em relação aos exemplos das skills nunca é bloqueador: bloqueia o que quebra execução, viola regra da empresa (perfil) ou está na lista de critérios de bloqueador do `revisor-qa-geral` (sleep, debug esquecido, tags proibidas, Karate sem `status`/validação do corpo etc.). Princípio das skills que conflite com o scaffold vira sugestão.
+- **Nenhum arquivo é alterado.** Diferença de estilo em relação aos exemplos das skills nunca é bloqueador: bloqueia o que quebra execução, viola regra da equipe (perfil) ou está na lista de critérios de bloqueador do `revisor-qa-geral` (sleep, debug esquecido, tags proibidas, Karate sem `status`/validação do corpo etc.). Princípio das skills que conflite com o scaffold vira sugestão.
 
 ---
 

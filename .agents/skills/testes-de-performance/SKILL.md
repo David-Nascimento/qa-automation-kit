@@ -3,7 +3,7 @@ name: testes-de-performance
 description: Padrão de testes de performance (carga, estresse, pico, resistência) com k6 e JMeter: modelagem de carga, critérios de aprovação (SLO/thresholds), massa, parametrização por ambiente e execução em CI. Use ao projetar ou revisar scripts de performance.
 ---
 
-> **Antes de usar esta skill, leia `.agents/project-profile.md`** (seção 10 — Performance). Ferramenta, caminhos, ambientes permitidos e metas da empresa vêm de lá e **vencem** os exemplos.
+> **Antes de usar esta skill, leia `.agents/project-profile.md`** (seção 10 — Performance). Ferramenta, caminhos, ambientes permitidos e metas da equipe vêm de lá e **vencem** os exemplos.
 
 > **Guarda:** se a seção 10 do perfil estiver `nenhum`/vazia ou `PERF_ROOT` vazio no `quality-gate.conf`, não há testes de performance: informe e **pare**.
 

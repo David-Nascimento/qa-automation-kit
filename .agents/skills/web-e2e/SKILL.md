@@ -3,7 +3,7 @@ name: web-e2e
 description: Padrão de testes web end-to-end com Page Objects para Playwright, Cypress e Selenium (TypeScript, JavaScript, Java ou Python). Use ao criar ou revisar specs, pages, fixtures e configuração de testes web, ou ao investigar testes web instáveis (flaky).
 ---
 
-> **Antes de usar esta skill, leia `.agents/project-profile.md`** (seção 8 — Web E2E). Ferramenta, linguagem, caminhos, convenções e regras da empresa vêm de lá e **vencem** os exemplos abaixo. Os **princípios** valem sempre; os exemplos de código são ilustrativos.
+> **Antes de usar esta skill, leia `.agents/project-profile.md`** (seção 8 — Web E2E). Ferramenta, linguagem, caminhos, convenções e regras da equipe vêm de lá e **vencem** os exemplos abaixo. Os **princípios** valem sempre; os exemplos de código são ilustrativos.
 
 > **Guarda:** se a seção 8 do perfil estiver `nenhum`/vazia ou `WEB_ROOT` vazio no `quality-gate.conf`, o repositório **não tem testes web**: informe isso e **pare** (não crie estrutura web sem pedido).
 

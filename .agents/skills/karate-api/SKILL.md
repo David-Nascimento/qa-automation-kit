@@ -3,7 +3,7 @@ name: karate-api
 description: Padrão de testes de API com Karate Framework (features, Background, autenticação, schemas JSON, massa, karate-config.js, runner paralelo). Use ao criar ou revisar testes de API, validar contratos ou configurar ambientes no Karate.
 ---
 
-> **Antes de usar esta skill, leia `.agents/project-profile.md`.** O projeto é gerado por um scaffold da empresa: caminhos, nomes de classes, formato de locators, métodos da classe base, tags e organização vêm do perfil. Os **princípios** desta skill valem sempre; os **exemplos de código e caminhos são ilustrativos** — traduza-os para a sintaxe e as convenções do scaffold. Em conflito, o perfil vence.
+> **Antes de usar esta skill, leia `.agents/project-profile.md`.** O projeto é gerado por um scaffold da equipe: caminhos, nomes de classes, formato de locators, métodos da classe base, tags e organização vêm do perfil. Os **princípios** desta skill valem sempre; os **exemplos de código e caminhos são ilustrativos** — traduza-os para a sintaxe e as convenções do scaffold. Em conflito, o perfil vence.
 
 
 > **Guarda:** se a seção 4 do perfil estiver `nenhum`/vazia ou `KARATE_ROOT` estiver vazio no `quality-gate.conf`, este repositório **não tem Karate**: informe isso ao usuário e **pare** (não crie estrutura Karate nem sugira adicioná-la sem pedido).

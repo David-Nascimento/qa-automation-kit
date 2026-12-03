@@ -3,13 +3,13 @@ name: mapear-projeto
 description: Lê a estrutura gerada pelo scaffold e preenche .agents/project-profile.md e .agents/quality-gate.conf a partir do código real
 ---
 
-Mapeie a arquitetura REAL deste repositório (gerado pelo scaffold da empresa). Se o usuário informou uma pasta raiz, use-a; senão use a raiz do repositório.
+Mapeie a arquitetura REAL deste repositório (gerado pelo scaffold da equipe). Se o usuário informou uma pasta raiz, use-a; senão use a raiz do repositório.
 
 Regras:
 - Não suponha nada. Todo valor preenchido precisa vir de um arquivo que você leu; cite o caminho.
 - Não altere nenhum arquivo fora de `.agents/`.
 - O kit cobre várias stacks (Ruby/Appium, Karate, web, API alternativa, performance, BDD em outras linguagens); mapeie **só** o que existe no repositório.
-- O que não puder ser descoberto pelo código (regra de empresa, ferramenta de gestão de testes) fica `PREENCHER` e vira pergunta no final.
+- O que não puder ser descoberto pelo código (regra de equipe, ferramenta de gestão de testes) fica `PREENCHER` e vira pergunta no final.
 
 Passos:
 1. Liste a árvore (ignore `.git`, `node_modules`, `target`, `build`, `vendor`, `reports`) até 5 níveis.

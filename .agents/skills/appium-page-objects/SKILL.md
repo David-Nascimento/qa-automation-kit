@@ -3,7 +3,7 @@ name: appium-page-objects
 description: Padrão de código Ruby para automação mobile com Appium, Cucumber e Page Objects (BasePage, locators, esperas, steps, hooks). Use ao criar ou revisar pages, step definitions, hooks ou ao investigar testes instáveis (flaky).
 ---
 
-> **Antes de usar esta skill, leia `.agents/project-profile.md`.** O projeto é gerado por um scaffold da empresa: caminhos, nomes de classes, formato de locators, métodos da classe base, tags e organização vêm do perfil. Os **princípios** desta skill valem sempre; os **exemplos de código e caminhos são ilustrativos** — traduza-os para a sintaxe e as convenções do scaffold. Em conflito, o perfil vence.
+> **Antes de usar esta skill, leia `.agents/project-profile.md`.** O projeto é gerado por um scaffold da equipe: caminhos, nomes de classes, formato de locators, métodos da classe base, tags e organização vêm do perfil. Os **princípios** desta skill valem sempre; os **exemplos de código e caminhos são ilustrativos** — traduza-os para a sintaxe e as convenções do scaffold. Em conflito, o perfil vence.
 
 
 # Padrão Ruby + Appium + Page Objects

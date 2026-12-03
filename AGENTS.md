@@ -1,10 +1,10 @@
 # Projeto de Automação de Testes — Instruções para o assistente de IA
 
-Este repositório foi **gerado pelo scaffold da empresa**. A arquitetura dele é fixa e é a referência — não a reestruture.
+Este repositório foi **gerado pelo scaffold da sua equipe**. A arquitetura dele é fixa e é a referência — não a reestruture.
 (Lido por Gemini CLI via `GEMINI.md` e pelo Antigravity como instrução do projeto.)
 
 ## Leitura obrigatória antes de qualquer tarefa
-1. **`.agents/project-profile.md`** — caminhos, nomes, classes base, convenções e regras da empresa. **É a fonte da verdade.**
+1. **`.agents/project-profile.md`** — caminhos, nomes, classes base, convenções e regras da equipe. **É a fonte da verdade.**
 2. A skill da área em que vai trabalhar (`gherkin-bdd`, `appium-page-objects`, `karate-api`, `web-e2e`, `api-outras-stacks`, `testes-de-performance`, `bdd-outras-linguagens`) e, dentro dela, só a `references/` da ferramenta do projeto.
 3. Os arquivos listados em "Exemplos de referência" no perfil: imite-os.
 
@@ -12,7 +12,7 @@ Se a seção do perfil da stack (8 a 11) estiver `nenhum`/vazia, a stack **não 
 Se o perfil ainda tiver campos `PREENCHER` relevantes para a tarefa, execute o comando `/mapear-projeto` ou pergunte ao usuário. **Nunca invente caminho, nome de classe ou método.**
 
 ## Hierarquia de decisão
-1. Regras da empresa e convenções do scaffold (perfil do projeto)
+1. Regras da equipe e convenções do scaffold (perfil do projeto)
 2. Código existente no repositório (o que já está em uso)
 3. Princípios das skills (Gherkin declarativo, steps finos, sem `sleep`, etc.)
 4. Exemplos de código das skills — **apenas ilustrativos**, adapte à sintaxe do scaffold
