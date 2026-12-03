@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/David-Nascimento/qa-automation-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/David-Nascimento/qa-automation-kit/actions/workflows/ci.yml)
 [![Licença: Proprietária](https://img.shields.io/badge/licen%C3%A7a-propriet%C3%A1ria-red.svg)](LICENSE)
-[![Versão](https://img.shields.io/badge/vers%C3%A3o-1.1.1-blue.svg)](CHANGELOG.md)
+[![Versão](https://img.shields.io/badge/vers%C3%A3o-1.2.0-blue.svg)](CHANGELOG.md)
 
 > **Em 3 linhas:** 27 skills e 10 comandos para o Gemini CLI/Antigravity criarem e revisarem testes (mobile, API, web, performance) **no padrão do seu projeto**, com um *quality gate* em shell que reprova `sleep`, `@wip`, URL fixa e segredo vazado. Sem dependência de fornecedor: é só Markdown + 1 script shell + 1 Ruby.
 
@@ -61,7 +61,7 @@ Skills e comandos em Markdown para **Gemini CLI** e **Antigravity** ajudarem a p
 | Este README | Documentação de referência: instalação, estrutura, configuração, comandos, skills, quality gate |
 | [docs/EXEMPLOS.md](docs/EXEMPLOS.md) | Passo a passo com o resultado esperado de cada comando |
 | [docs/ESTRUTURA.md](docs/ESTRUTURA.md) | Estado atual do kit com árvores em imagem: estrutura, skills por tipo, mapa por frente e fluxo |
-| [exemplos/](exemplos/README.md) | Projeto bom (aprovado) e ruim (reprovado) para testar o quality gate |
+| [exemplos/](exemplos/README.md) | Projeto bom e ruim para o quality gate + 5 projetos por stack com defeitos plantados e o [roteiro de teste](exemplos/ROTEIRO-DE-TESTE.md) das skills |
 | [CONTRIBUTING.md](CONTRIBUTING.md) · [CHANGELOG.md](CHANGELOG.md) · [SECURITY.md](SECURITY.md) · [LICENSE](LICENSE) | Como contribuir, histórico de versões, segurança e licença (proprietária) |
 
 ## 2. Pré-requisitos
@@ -103,7 +103,7 @@ GUIA-RAPIDO.md                 # recomendações e rotina diária em uma página
 docs/EXEMPLOS.md               # passo a passo com o resultado esperado de cada comando
 docs/ESTRUTURA.md              # estado atual do kit: inventário, árvores em imagem e fluxo
 docs/img/                      # imagens das árvores (+ fonte/ com os scripts que as geram)
-exemplos/                      # projeto-bom e projeto-ruim para testar o quality gate
+exemplos/                      # projeto-bom/ruim (gate) + 5 projetos por stack e ROTEIRO-DE-TESTE.md
 .github/                       # CI do kit, templates de issue e de PR
 LICENSE · VERSION · CHANGELOG.md · CONTRIBUTING.md · SECURITY.md · .gitleaks.toml
 .agents/

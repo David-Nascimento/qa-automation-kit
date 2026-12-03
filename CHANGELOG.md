@@ -4,6 +4,11 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); 
 
 ## [Não lançado]
 
+## [1.2.0] - 2026-12-03
+### Adicionado
+- 5 projetos de exemplo com defeitos plantados (`app-mobile-ruby`, `api-karate`, `web-playwright`, `api-pytest`, `perf-k6`) e `exemplos/ROTEIRO-DE-TESTE.md`.
+- CI roda o gate em todos os exemplos.
+
 ## [1.1.1] - 2026-12-03
 ### Corrigido
 - Referência quebrada em `projetar-testes` (caminho de `tecnicas.md`).

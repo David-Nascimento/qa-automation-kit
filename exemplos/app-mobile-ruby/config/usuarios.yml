@@ -1,0 +1,3 @@
+# Só e-mails. Senhas vêm de variáveis de ambiente (SENHA_<CHAVE>).
+cliente_valido:
+  email: cliente.valido@example.com

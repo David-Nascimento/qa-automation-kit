@@ -47,6 +47,15 @@ jobs:
             echo "::error::o gate deveria reprovar o projeto ruim"; exit 1
           fi
 
+      - name: Gate reprova os exemplos por stack
+        run: |
+          for p in app-mobile-ruby api-karate web-playwright api-pytest perf-k6; do
+            if (cd exemplos/$p && QG_CONF="$PWD/quality-gate.conf" bash ../../.agents/skills/static-quality-gate/scripts/quality_gate.sh >/dev/null 2>&1); then
+              echo "::error::o gate deveria reprovar exemplos/$p"; exit 1
+            fi
+            echo "ok: $p reprovado como esperado"
+          done
+
       - name: gitleaks
         uses: gitleaks/gitleaks-action@v2
         env:
