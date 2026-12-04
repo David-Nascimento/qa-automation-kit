@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/David-Nascimento/qa-automation-kit/actions/workflows/ci.yml/badge.svg)](https://github.com/David-Nascimento/qa-automation-kit/actions/workflows/ci.yml)
 [![Licença: Proprietária](https://img.shields.io/badge/licen%C3%A7a-propriet%C3%A1ria-red.svg)](LICENSE)
-[![Versão](https://img.shields.io/badge/vers%C3%A3o-1.2.0-blue.svg)](CHANGELOG.md)
+[![Versão](https://img.shields.io/badge/vers%C3%A3o-1.3.0-blue.svg)](CHANGELOG.md)
 
 > **Em 3 linhas:** 27 skills e 10 comandos para o Gemini CLI/Antigravity criarem e revisarem testes (mobile, API, web, performance) **no padrão do seu projeto**, com um *quality gate* em shell que reprova `sleep`, `@wip`, URL fixa e segredo vazado. Sem dependência de fornecedor: é só Markdown + 1 script shell + 1 Ruby.
 
@@ -133,7 +133,7 @@ LICENSE · VERSION · CHANGELOG.md · CONTRIBUTING.md · SECURITY.md · .gitleak
 | Arquivo | O que guarda |
 |---|---|
 | `.agents/project-profile.md` | Caminhos, classe base das pages, formato de locators, métodos de espera, tags obrigatórias, regras da equipe, arquivos de referência, padrões de design de teste. Campos `PREENCHER` ainda não foram confirmados. |
-| `.agents/quality-gate.conf` | Pastas de features/pages/steps, raiz do Karate, tag obrigatória, tags proibidas, nível do xpath. Lido pelo gate e pelo relatório. |
+| `.agents/quality-gate.conf` | Nasce **neutro** (nenhuma stack ativa). O `/mapear-projeto` o reescreve só com as stacks que o repositório tem (projeto Karate não fica com variável de Ruby) e o gate imprime `Stacks ativas: ...`. Regras gerais: tags proibidas, segredos, segurança, baseline. |
 
 ### Stacks opcionais (web, API alternativa, performance, BDD em outras linguagens)
 O kit só trabalha com o que o repositório tem. O `/mapear-projeto` detecta as stacks e preenche as seções **8 a 11** do perfil (e as variáveis `WEB_*`, `API_ALT_*`, `PERF_*` do `.conf`); o que não existe fica `nenhum`, e as skills daquela stack **param** em vez de criar estrutura. Cada skill de conhecimento tem `references/` por ferramenta: o assistente lê só a da ferramenta do projeto.
@@ -299,7 +299,7 @@ No CI, rode o mesmo script em um job **antes** dos jobs que sobem device farm ou
 
 | Sintoma | Causa provável | O que fazer |
 |---|---|---|
-| Gate: `bundle/Gemfile ausente — RuboCop e dry-run não executados` | `RUBY_ROOT` errado no `.conf` | Aponte `RUBY_ROOT` para a pasta do `Gemfile` ou rode `/mapear-projeto` |
+| Gate: `bundle/Gemfile ausente — RuboCop e dry-run não executados` | `RUBY_ROOT` errado no `.conf` (o mobile só roda se `RUBY_ROOT` estiver preenchido) | Aponte `RUBY_ROOT` para a pasta do `Gemfile` ou rode `/mapear-projeto` |
 | Gate: `Nenhuma pasta de features/pages encontrada` | Caminhos do `.conf` não batem com o scaffold | Ajuste `FEATURES_DIRS`, `PAGES_DIRS`, `STEPS_DIRS` |
 | Gate trava ou falha no Windows | Rodando no PowerShell | Use Git Bash ou WSL |
 | Gate reprova tudo em projeto antigo | Dívida legada | Corrija por área; o `/mapear-projeto` informa a contagem inicial |

@@ -29,6 +29,8 @@ Se um princípio das skills conflitar com o scaffold, siga o scaffold e aponte o
 
 Use **só** as stacks que o repositório tem (seções 2, 4 e 8 a 11 do perfil). O que não existe, não se cria.
 
+**Depois do `/mapear-projeto`, tudo parte da estrutura mapeada:** o perfil e o `.agents/quality-gate.conf` descrevem só as stacks reais; seção `nenhum` = não aplicar, não sugerir e não criar nada dessa stack (nem regras, nem exemplos, nem variáveis de configuração). Ao receber um comando (`/nome` no Gemini/Antigravity ou `@nome` no Codex), carregue a skill de mesmo nome por inteiro e execute todos os passos até o formato de resposta final.
+
 ## Princípios (valem dentro de qualquer estrutura)
 0. **Projete antes de escrever**: toda história nova passa pela skill `design-de-teste` (regras → técnicas → casos → nível de automação).
 1. **Gherkin declarativo**: comportamento de negócio, sem cliques, ids ou detalhes técnicos.

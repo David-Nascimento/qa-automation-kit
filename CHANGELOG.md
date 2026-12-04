@@ -4,6 +4,14 @@ Formato baseado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/); 
 
 ## [Não lançado]
 
+## [1.3.0] - 2026-12-03
+### Alterado
+- `quality-gate.conf` nasce **neutro**: nenhuma stack ativa por padrão (antes o mobile/Ruby vinha ligado). Blocos por stack; o `/mapear-projeto` agora **reescreve o conf só com as stacks mapeadas** e apaga as demais.
+- `quality_gate.sh`: `RUBY_ROOT` vazio por padrão; imprime `Stacks ativas: ...` e avisa quando não há conf.
+- `AGENTS.md`: depois do mapeamento, tudo parte da estrutura mapeada (seção `nenhum` = não aplicar). Regra de comando para Gemini (`/nome`) e Codex (`@nome`).
+- Perfil: seções 2, 3 e 4 também valem `nenhum` quando a stack não existe.
+- Exemplos: confs enxutos, com `# Stacks mapeadas`.
+
 ## [1.2.0] - 2026-12-03
 ### Adicionado
 - 5 projetos de exemplo com defeitos plantados (`app-mobile-ruby`, `api-karate`, `web-playwright`, `api-pytest`, `perf-k6`) e `exemplos/ROTEIRO-DE-TESTE.md`.

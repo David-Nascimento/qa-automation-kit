@@ -24,7 +24,7 @@ for arg in "$@"; do
 done
 
 # Defaults (sobrescritos pelo .conf)
-RUBY_ROOT="."; FEATURES_DIRS="features"; PAGES_DIRS="features/pages"
+RUBY_ROOT=""; FEATURES_DIRS="features"; PAGES_DIRS="features/pages"
 STEPS_DIRS="features/step_definitions"; SUPPORT_DIRS="features/support"; EXTRA_RUBY_DIRS=""
 CUCUMBER_DRY_RUN_ARGS="--dry-run --strict --format progress"
 KARATE_ROOT=""; KARATE_FEATURES_DIRS="src/test/java"; KARATE_BUILD="auto"
@@ -41,9 +41,16 @@ if [ -f "$CONF" ]; then
   # shellcheck disable=SC1090
   source "$CONF"
 else
-  echo "⚠️  $CONF não encontrado — usando caminhos padrão. Rode /mapear-projeto."
+  echo "⚠️  $CONF não encontrado — nenhuma stack ativa. Rode /mapear-projeto para gerar o conf a partir da estrutura real."
 fi
 [ -z "$BASELINE_FILE" ] && BASELINE_FILE="$AGENTS_DIR/quality-gate.baseline"
+STACKS_ATIVAS=""
+[ -n "$RUBY_ROOT" ] && [ -d "$RUBY_ROOT" ] && STACKS_ATIVAS="$STACKS_ATIVAS mobile"
+[ -n "$KARATE_ROOT" ] && [ -d "$KARATE_ROOT" ] && STACKS_ATIVAS="$STACKS_ATIVAS karate"
+[ -n "$WEB_ROOT" ] && [ -d "$WEB_ROOT" ] && STACKS_ATIVAS="$STACKS_ATIVAS web"
+[ -n "$API_ALT_ROOT" ] && [ -d "$API_ALT_ROOT" ] && STACKS_ATIVAS="$STACKS_ATIVAS api-alt"
+[ -n "$PERF_ROOT" ] && [ -d "$PERF_ROOT" ] && STACKS_ATIVAS="$STACKS_ATIVAS performance"
+echo "Stacks ativas:${STACKS_ATIVAS:- nenhuma (configure o .conf ou rode /mapear-projeto)}"
 
 TMP="$(mktemp -d)"; trap 'rm -rf "$TMP"' EXIT
 : > "$TMP/newkeys"; : > "$TMP/matched"

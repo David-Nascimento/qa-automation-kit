@@ -10,7 +10,7 @@ Scaffold/gerador: `PREENCHER` (nome do gerador, versão, link interno)
 
 ---
 
-> Seções 8 a 11 são **opcionais**: preencha só as stacks que o repositório tem e deixe `nenhum` nas demais. Skills e revisores de cada stack **param** quando a seção correspondente é `nenhum`.
+> Seções 2, 3 e 4 e 8 a 11 valem **`nenhum`** quando a stack não existe no repositório (ex.: projeto só Karate = seções 2 e 3 `nenhum`). Preencha só as stacks reais. Skills e revisores de cada stack **param** quando a seção correspondente é `nenhum`.
 
 ## 1. Arquivos gerados pelo scaffold (não reestruturar)
 Liste pastas/arquivos que o scaffold cria e que **não devem ser movidos, renomeados ou reescritos** pelos agents.
