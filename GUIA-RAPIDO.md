@@ -32,6 +32,7 @@ bash .agents/skills/static-quality-gate/scripts/quality_gate.sh --baseline   # s
 | Quer saber se falta teste | `/revisar-cobertura <história ou design>` |
 | Precisa entregar a documentação dos testes | `/documentar-features` |
 | A estrutura do projeto mudou | `/mapear-projeto` de novo e revise o perfil |
+| Usa o agentes-qa-hub (opcional) | Preencha a seção 12 do perfil; o `/projetar-testes` lê o `story.json` e os comandos de escrita põem a tag do caso do `casos.json` ([guia](docs/INTEGRACAO-AGENTES.md)) |
 
 | Camada | Comando | Quando escolher |
 |---|---|---|

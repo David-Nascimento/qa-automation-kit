@@ -61,6 +61,7 @@ Skills e comandos em Markdown para **Gemini CLI** e **Antigravity** ajudarem a p
 | Este README | Documentação de referência: instalação, estrutura, configuração, comandos, skills, quality gate |
 | [docs/EXEMPLOS.md](docs/EXEMPLOS.md) | Passo a passo com o resultado esperado de cada comando |
 | [docs/ESTRUTURA.md](docs/ESTRUTURA.md) | Estado atual do kit com árvores em imagem: estrutura, skills por tipo, mapa por frente e fluxo |
+| [docs/INTEGRACAO-AGENTES.md](docs/INTEGRACAO-AGENTES.md) | Integração opcional com o agentes-qa-hub: da story no Jira ao teste automatizado com resultado no Zephyr |
 | [exemplos/](exemplos/README.md) | Projeto bom e ruim para o quality gate + 5 projetos por stack com defeitos plantados e o [roteiro de teste](exemplos/ROTEIRO-DE-TESTE.md) das skills |
 | [CONTRIBUTING.md](CONTRIBUTING.md) · [CHANGELOG.md](CHANGELOG.md) · [SECURITY.md](SECURITY.md) · [LICENSE](LICENSE) | Como contribuir, histórico de versões, segurança e licença (proprietária) |
 
@@ -276,6 +277,7 @@ Gera `.agents/quality-gate.baseline` (commite-o). A chave é regra + arquivo + c
 | **Auditar o que já existe** | `/revisar-cobertura` com a história ou o design |
 | **Entregar documentação dos testes** | `/documentar-features` (com enriquecimento) |
 | **Projeto novo ou estrutura mudou** | `/mapear-projeto` e revisar o perfil |
+| **Com o agentes-qa-hub** (opcional) | `npm run atena -- avaliar` → `/projetar-testes` (lê o `story.json`) → `.feature` revisado → `npm run zeus -- --feature` → `/novo-teste-api` (tag e chave do `casos.json`) → gate → `/revisar`. Veja [docs/INTEGRACAO-AGENTES.md](docs/INTEGRACAO-AGENTES.md) |
 
 ## 10. Pré-commit e CI
 

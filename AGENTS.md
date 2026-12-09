@@ -45,6 +45,9 @@ Use **só** as stacks que o repositório tem (seções 2, 4 e 8 a 11 do perfil).
 10. **API em qualquer stack**: sem hardcode de URL/token/senha, timeout explícito, massa própria e testes independentes.
 11. **Performance**: todo script tem critério de aprovação automático (thresholds/assertions) e é parametrizado; **nunca invente SLO ou volume** (pergunte ou marque `ASSUMIDO`) e nunca rode carga em produção sem autorização explícita.
 
+## Integração opcional com o agentes-qa-hub
+Se a seção 12 do perfil estiver preenchida, os agentes (Jira, Zephyr, Jenkins) e o kit trabalham juntos por arquivos em `<pasta dos agentes>/saida/<STORY>/`: `story.json` (critérios avaliados) alimenta o `/projetar-testes`; `casos.json` (chave e tag de cada caso no Zephyr) vai para os testes criados por `/novo-teste-api`, `/novo-teste-web` e `/nova-feature`. O kit **só lê** esses arquivos e nunca chama Jira ou Jenkins. Guia: `.agents/integracao-agentes.md`.
+
 ## Conduta
 - Responda em português.
 - Não faça commit nem push, e não gere ou atualize a baseline do gate (`--baseline`), sem pedido explícito.
